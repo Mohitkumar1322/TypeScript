@@ -1,0 +1,3 @@
+//annotation 
+
+let w:number;

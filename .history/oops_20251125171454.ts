@@ -1,0 +1,6 @@
+//Class and Object
+
+class Device{
+    name="lg";
+    price=1200
+}

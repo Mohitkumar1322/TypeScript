@@ -1,0 +1,4 @@
+function abcd():string{
+    return "";
+
+}

@@ -1,0 +1,4 @@
+//type indference 
+
+
+let a =

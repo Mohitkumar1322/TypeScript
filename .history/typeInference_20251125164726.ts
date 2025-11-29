@@ -1,0 +1,7 @@
+//annotation 
+
+//inference 
+let d = 12;
+//hrere we havent 
+let w:number|boolean;
+

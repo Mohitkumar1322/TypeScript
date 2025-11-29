@@ -1,0 +1,25 @@
+//Class and Object
+
+// class Device{
+//     name="lg";
+//     price=1200;
+//     category="digital";
+// }
+
+// class Bottle{
+//     radiues=120;
+//     price=100;
+//     color="white";
+// }
+
+// let d1=new Device();
+// let d2=new Device();
+
+
+//Constructor 
+//factory -> Machine inside Factory -> cars making
+
+//production from machine can be changed everytime 
+
+//ek aise machine jo ki produce krri h  final consumable product usko hum constructor kehte 
+

@@ -1,0 +1,31 @@
+//annotation 
+
+//inference 
+// let d = 12;
+// //hrere we havent 
+// let w:number|boolean;
+
+
+
+// function ab(a:number,b:string){//type annotation
+    
+// }
+
+//we can tell what can be there in object and that definition can be give in interference
+
+interface User{
+    name:string,
+    email:string,
+    password:string,
+    gender?:string
+}
+
+function getData(obj:User){
+    obj.email;
+    //object m bhi name,email,password hona chaiye
+}
+getData({name:"harsh",email:"mohit@",password:"kumar"});//here obj has user inteferrence;
+
+
+
+//there is an function which accepting the obj inside it and then for that we need to create the interferernece of what type of object it needs to declare so above i cant pass obj inside the function it can only be done by interference

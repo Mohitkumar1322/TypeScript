@@ -1,0 +1,15 @@
+//annotation 
+
+//inference 
+// let d = 12;
+// //hrere we havent 
+// let w:number|boolean;
+
+
+
+// function ab(a:number,b:string){//type annotation
+    
+// }
+
+//we can tell what can be there in object and that definition can be give in interference
+

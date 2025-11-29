@@ -1,0 +1,19 @@
+//Class and Object
+
+// class Device{
+//     name="lg";
+//     price=1200;
+//     category="digital";
+// }
+
+// class Bottle{
+//     radiues=120;
+//     price=100;
+//     color="white";
+// }
+
+// let d1=new Device();
+// let d2=new Device();
+
+
+//Constructor 

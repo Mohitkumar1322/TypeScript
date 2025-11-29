@@ -1,0 +1,25 @@
+function abcd():string{
+    return "";
+
+}
+//this will return string so this is how function will be made
+
+
+function ab(name:string , age:number,gender?:string){
+
+}
+
+ab("mohit",23,"male");
+ab("kumar",32);
+
+//Default Paramenters
+
+
+
+function ab(name:string , age:number,gender:string="Gandu"){
+    console.log(name,age,gender);
+
+}
+
+ab("mohit",23);
+ab("kumar",32);

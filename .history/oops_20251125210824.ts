@@ -1,0 +1,57 @@
+//Class and Object
+
+// class Device{
+//     name="lg";
+//     price=1200;
+//     category="digital";
+// }
+
+// class Bottle{
+//     radiues=120;
+//     price=100;
+//     color="white";
+// }
+
+// let d1=new Device();
+// let d2=new Device();
+
+
+//Constructor 
+//factory -> Machine inside Factory -> cars making
+
+//production from machine can be changed everytime 
+
+//ek aise machine jo ki produce krri h  final consumable product usko hum constructor kehte 
+
+//sanche padhte h upr se biscuit pr that is machine that giving shape this machine is constructor
+
+
+class BottleMaker{
+    constructor(public name:string,public price: number){//class ko chalane k baad constructor sabse phle chalta 
+        //here machine is constructor and its molding the object with desired value
+
+
+    }
+}
+
+let b1=new BottleMaker("Milton",1200);// consturctor use this and make it object 
+let c2=new BottleMaker("King",320);
+
+
+
+
+
+//This keyword 
+class ac{
+    name="harsh";
+    //properties are made outside and then access inside
+
+    //change name is method not a fundtion ,
+    changeName(){
+        this.name;
+        //accessing the name by this.name as inside the class we can get the 
+
+    }
+}
+
+

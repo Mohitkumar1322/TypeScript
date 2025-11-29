@@ -1,0 +1,34 @@
+//Basic type 
+
+//primitvie type (number ,string ,boolean)
+
+a=[1,2,4,5,3];
+b=a;
+
+//b se akhri member hata do = [1,2,4,5];
+//here a will not change as
+
+//a=[1,2,4,5,3];
+
+//[],{},() -> if any bracket put then value is reference
+//else all value is primitve
+
+
+// 12
+// harsh 
+// mohit 
+// true
+// {} -> reference
+// [] ->reference
+// () ->reference
+// "apple" ->primitive
+
+var a=true; //->this is primitve value can be copied but reference we cant copy another method is used to copy
+var b = 69
+
+var c=b; // c is copy of b
+
+var ab=[1,2,3];
+var k=ab;  // k k andr ab agyaaa
+
+

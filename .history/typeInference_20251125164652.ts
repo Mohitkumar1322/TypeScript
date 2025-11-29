@@ -1,0 +1,3 @@
+//annotation 
+
+let a:number;
